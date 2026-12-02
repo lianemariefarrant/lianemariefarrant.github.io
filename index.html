@@ -6,21 +6,21 @@
   <title>Liane Farrant — Senior Marketing Operations Strategist, Systems Architect &amp; TPM</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;1,8..60,400&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg-primary: #FAF9F6;
-      --bg-secondary: #F2EFE9;
+      --bg-primary: #FFFFFF;
+      --bg-secondary: #F6F7F8;
       --bg-card: #FFFFFF;
       --navy-deep: #132238;
       --navy-mid: #4A5B6B;
       --navy-tint: #E8EFEA;
       --text-main: #1C2532;
       --text-muted: #536070;
-      --border-subtle: #E2DDD5;
+      --border-subtle: #D9DEE3;
       --accent-gold: #2F5242;
-      --font-serif: 'Newsreader', Georgia, serif;
-      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-serif: 'Source Serif 4', Georgia, serif;
+      --font-sans: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
     }
 
     * {
@@ -42,7 +42,7 @@
       position: sticky;
       top: 0;
       z-index: 50;
-      background-color: rgba(250, 249, 246, 0.92);
+      background-color: rgba(255, 255, 255, 0.92);
       backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border-subtle);
     }
@@ -401,18 +401,8 @@
       border-top: 1px solid var(--border-subtle);
     }
 
-    .principle-card.navy {
+    .principle-card.wide {
       grid-column: 1 / -1;
-      background-color: var(--navy-deep);
-      border-color: var(--navy-deep);
-    }
-
-    .principle-card.navy h3 {
-      color: #FFFFFF;
-    }
-
-    .principle-card.navy p {
-      color: #D8E1EC;
     }
 
     /* Stack Tags */
@@ -610,6 +600,26 @@
       color: var(--text-muted);
       line-height: 1.65;
     }
+
+    /* Resume page */
+    .resume-header { max-width: 720px; margin-bottom: 2rem; }
+    .resume-actions { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 1.25rem; }
+    .resume-frame {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      padding: 0.6rem;
+    }
+    .resume-frame iframe {
+      display: block;
+      width: 100%;
+      height: 85vh;
+      min-height: 640px;
+      border: 0;
+      border-radius: 4px;
+    }
+    .resume-fallback { font-size: 0.9rem; color: var(--text-muted); margin-top: 1rem; }
+    .resume-fallback a { color: var(--navy-deep); font-weight: 500; }
 
     /* Endorsements / Referral Quotes */
     .quotes-section {
@@ -893,6 +903,7 @@
         <button id="btn-about" class="nav-btn active" onclick="switchTab('about')">About</button>
         <button id="btn-work" class="nav-btn" onclick="switchTab('work')">Showcase</button>
         <button id="btn-recs" class="nav-btn" onclick="switchTab('recs')">Recommendations</button>
+        <button id="btn-resume" class="nav-btn" onclick="switchTab('resume')">Resume</button>
         <a href="mailto:lianemarie89@gmail.com" class="nav-contact">Get in Touch</a>
       </nav>
     </div>
@@ -957,6 +968,7 @@
 
           <div style="margin-top: 1.75rem; display: flex; gap: 1rem; flex-wrap: wrap;">
             <button class="nav-btn active" style="padding: 0.75rem 1.4rem;" onclick="switchTab('work')">Explore the Showcase &rarr;</button>
+            <a href="Liane_Farrant_Resume.pdf" download class="nav-contact" style="padding: 0.7rem 1.3rem;">Download Resume</a>
             <a href="https://www.linkedin.com/in/liane-f-08204916a" target="_blank" rel="noopener" class="nav-contact" style="padding: 0.7rem 1.3rem;">LinkedIn Profile</a>
           </div>
         </div>
@@ -1019,7 +1031,7 @@
             <h3>How I architect</h3>
             <p>I start with the people and the process before the platform, and I invest in relationships across the organization, because trust is what turns a sound solution into one people adopt. I give every program one source of truth, so status and decisions live in the system and not in someone's head. I build repeatable patterns, so one team's win becomes everyone's standard. And I automate the handoffs instead of relying on discipline, so the system holds up as it grows and a new team can onboard quickly, without adding complexity.</p>
           </article>
-          <article id="sec-next" class="principle-card navy">
+          <article id="sec-next" class="principle-card wide">
             <h3>What I'm looking for and why</h3>
             <p>Lifecycle, platform administration, CRM sync, automation, analytics, project leadership, and AI are only part of the picture. My breadth is deliberate, not scattered: I understand how systems, data, workflows, reporting, and teams connect end to end, so I can step into new roles and responsibilities within the same realm with confidence. That's why I'm looking for senior roles across marketing operations and adjacent areas, from lifecycle and martech architecture to automation and program leadership, and why I seek out the ones that stretch me: growth makes me better at all of it.</p>
           </article>
@@ -1504,6 +1516,23 @@
         <a href="mailto:lianemarie89@gmail.com" class="cta-btn">Start a Conversation</a>
       </div>
     </section>
+
+    <!-- PAGE 4: RESUME -->
+    <section id="page-resume" class="page-section">
+      <div class="resume-header">
+        <span class="eyebrow">Resume</span>
+        <h1>The two-page version.</h1>
+        <p class="body-text">Eight years of marketing operations at a glance. View it here or download the PDF.</p>
+        <div class="resume-actions">
+          <a href="Liane_Farrant_Resume.pdf" download class="nav-btn active" style="padding: 0.75rem 1.4rem; text-decoration: none;">Download PDF</a>
+          <a href="Liane_Farrant_Resume.pdf" target="_blank" rel="noopener" class="nav-contact" style="margin-left: 0; padding: 0.7rem 1.3rem;">Open in a new tab</a>
+        </div>
+      </div>
+      <div class="resume-frame">
+        <iframe src="Liane_Farrant_Resume.pdf#view=FitH" title="Liane Farrant resume (PDF)"></iframe>
+      </div>
+      <p class="resume-fallback">Can&rsquo;t see the preview on your device? <a href="Liane_Farrant_Resume.pdf" target="_blank" rel="noopener">Open the PDF directly</a>.</p>
+    </section>
   </main>
 
   <footer>
@@ -1512,7 +1541,7 @@
 
   <script>
     function switchTab(tabName) {
-      ['about', 'work', 'recs'].forEach(function (name) {
+      ['about', 'work', 'recs', 'resume'].forEach(function (name) {
         document.getElementById('btn-' + name).classList.toggle('active', tabName === name);
         document.getElementById('page-' + name).classList.toggle('active', tabName === name);
       });
